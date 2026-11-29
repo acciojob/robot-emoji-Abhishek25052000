@@ -1,1 +1,31 @@
-/*  your css code here. If applicable */
+.head{
+	width:150px;
+	height:150px;
+	margin:50px;
+	background-color:#a4d9eb;
+	border:5px solid #9bbcc2;
+	border-radius:20px;
+}
+.bulb{
+	height:30px;
+	width:30px;
+	background-color:#ffa500;
+	border-radius:100px;
+	justify-content:center;
+	margin-left:60px;
+	margin-top:-50px;
+	
+}
+.stick{
+	width:10px;
+	height:15px;
+	background-color:#808080;
+	margin-left:70px;
+	margin-top:1px;
+}
+.ears{
+	width:10px;
+	height:50px;
+	background-color:#c90a0a;
+	
+}
